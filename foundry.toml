@@ -1,0 +1,22 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+remappings = ["@openzeppelin=lib/openzeppelin-contracts"]
+ffi = true
+broadcast = "broadcast"
+allow_paths = ["broadcast"]
+
+[[profile.default.fs_permissions]]
+access = "read"
+path = "out"
+
+[[profile.default.fs_permissions]]
+access = "read"
+path = "broadcast"
+
+[[profile.default.fs_permissions]]
+access = "read"
+path = "./images"
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
